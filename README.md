@@ -70,5 +70,5 @@ See [docs/sheet-schema.md](docs/sheet-schema.md).
 ## Screenshots
 ![Workflow canvas](docs/workflow-canvas.png)
 ![Successful run](docs/successful-run.png)
-![Error run](docs/error-run.png)
+![Telegram error alert](docs/telegram-error-alert.png)
 Add screenshots of the workflow canvas and a successful run in `docs/`.
