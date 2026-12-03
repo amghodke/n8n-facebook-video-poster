@@ -68,5 +68,7 @@ See [docs/sheet-schema.md](docs/sheet-schema.md).
 - [ ] LLM-generated captions
 
 ## Screenshots
-
+![Workflow canvas](docs/workflow-canvas.png)
+![Successful run](docs/successful-run.png)
+![Error run](docs/error-run.png)
 Add screenshots of the workflow canvas and a successful run in `docs/`.
